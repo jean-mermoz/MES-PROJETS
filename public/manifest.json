@@ -1,0 +1,15 @@
+{
+  "name": "VILLA LTJ — Restaurant & Hôtel",
+  "short_name": "Villa LTJ",
+  "description": "Gastronomie Ivoiro-Camerounaise à Abidjan. Réservez votre table ou votre chambre en ligne.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0a0a",
+  "theme_color": "#D4AF6A",
+  "lang": "fr",
+  "categories": ["food", "travel", "lifestyle"],
+  "icons": [
+    { "src": "/favicon.svg", "type": "image/svg+xml", "sizes": "any", "purpose": "any maskable" }
+  ]
+}
