@@ -1,0 +1,886 @@
+{
+  "Régression Logistique": {
+    "Negatif": {
+      "top_positif": [
+        {
+          "mot": "lit",
+          "score": 1.8971
+        },
+        {
+          "mot": "login",
+          "score": 1.8467
+        },
+        {
+          "mot": "nicht",
+          "score": 1.7524
+        },
+        {
+          "mot": "account",
+          "score": 1.7434
+        },
+        {
+          "mot": "schlecht",
+          "score": 1.637
+        },
+        {
+          "mot": "updat",
+          "score": 1.5997
+        },
+        {
+          "mot": "non",
+          "score": 1.5443
+        },
+        {
+          "mot": "kanäl",
+          "score": 1.4318
+        },
+        {
+          "mot": "worst",
+          "score": 1.3909
+        },
+        {
+          "mot": "log",
+          "score": 1.3396
+        },
+        {
+          "mot": "nul",
+          "score": 1.3216
+        },
+        {
+          "mot": "impossibl",
+          "score": 1.3213
+        },
+        {
+          "mot": "messeng lit",
+          "score": 1.3183
+        },
+        {
+          "mot": "pessim",
+          "score": 1.3165
+        },
+        {
+          "mot": "not",
+          "score": 1.267
+        },
+        {
+          "mot": "annoying",
+          "score": 1.2452
+        },
+        {
+          "mot": "download",
+          "score": 1.2363
+        },
+        {
+          "mot": "ne",
+          "score": 1.2227
+        },
+        {
+          "mot": "schifo",
+          "score": 1.2008
+        },
+        {
+          "mot": "cod",
+          "score": 1.1975
+        }
+      ],
+      "top_negatif": [
+        {
+          "mot": "cool",
+          "score": -1.7743
+        },
+        {
+          "mot": "sup",
+          "score": -1.6069
+        },
+        {
+          "mot": "aim",
+          "score": -1.4984
+        },
+        {
+          "mot": "gut",
+          "score": -1.4463
+        },
+        {
+          "mot": "merc",
+          "score": -1.4225
+        },
+        {
+          "mot": "excellent",
+          "score": -1.4006
+        },
+        {
+          "mot": "nic",
+          "score": -1.3739
+        },
+        {
+          "mot": "good",
+          "score": -1.3496
+        },
+        {
+          "mot": "great",
+          "score": -1.3318
+        },
+        {
+          "mot": "zufrieden",
+          "score": -1.3182
+        }
+      ]
+    },
+    "Neutre": {
+      "top_positif": [
+        {
+          "mot": "access",
+          "score": 2.3616
+        },
+        {
+          "mot": "nearby",
+          "score": 1.9453
+        },
+        {
+          "mot": "lik use",
+          "score": 1.8406
+        },
+        {
+          "mot": "emankhan",
+          "score": 1.7304
+        },
+        {
+          "mot": "dispos",
+          "score": 1.6795
+        },
+        {
+          "mot": "propos",
+          "score": 1.6527
+        },
+        {
+          "mot": "frais",
+          "score": 1.6473
+        },
+        {
+          "mot": "boutiqu",
+          "score": 1.6094
+        },
+        {
+          "mot": "aber",
+          "score": 1.5623
+        },
+        {
+          "mot": "quest",
+          "score": 1.494
+        },
+        {
+          "mot": "passabl",
+          "score": 1.4871
+        },
+        {
+          "mot": "gratuit",
+          "score": 1.4776
+        },
+        {
+          "mot": "app help",
+          "score": 1.476
+        },
+        {
+          "mot": "fix",
+          "score": 1.4479
+        },
+        {
+          "mot": "lov indi",
+          "score": 1.4319
+        },
+        {
+          "mot": "liked",
+          "score": 1.4313
+        },
+        {
+          "mot": "hang",
+          "score": 1.4277
+        },
+        {
+          "mot": "tutt",
+          "score": 1.4214
+        },
+        {
+          "mot": "disponibl",
+          "score": 1.4094
+        },
+        {
+          "mot": "foto",
+          "score": 1.3998
+        }
+      ],
+      "top_negatif": [
+        {
+          "mot": "app",
+          "score": -2.0858
+        },
+        {
+          "mot": "best",
+          "score": -1.1426
+        },
+        {
+          "mot": "vrai",
+          "score": -1.0339
+        },
+        {
+          "mot": "temp",
+          "score": -0.9517
+        },
+        {
+          "mot": "login",
+          "score": -0.8792
+        },
+        {
+          "mot": "wechat",
+          "score": -0.8776
+        },
+        {
+          "mot": "chauffeur",
+          "score": -0.8168
+        },
+        {
+          "mot": "facebook",
+          "score": -0.8103
+        },
+        {
+          "mot": "sempr",
+          "score": -0.7894
+        },
+        {
+          "mot": "lit",
+          "score": -0.7893
+        }
+      ]
+    },
+    "Positif": {
+      "top_positif": [
+        {
+          "mot": "excellent",
+          "score": 1.9989
+        },
+        {
+          "mot": "ottim",
+          "score": 1.8613
+        },
+        {
+          "mot": "top",
+          "score": 1.8235
+        },
+        {
+          "mot": "ottimo",
+          "score": 1.7091
+        },
+        {
+          "mot": "cool",
+          "score": 1.5969
+        },
+        {
+          "mot": "sehr",
+          "score": 1.5674
+        },
+        {
+          "mot": "best",
+          "score": 1.5661
+        },
+        {
+          "mot": "meilleur",
+          "score": 1.5571
+        },
+        {
+          "mot": "easy",
+          "score": 1.5309
+        },
+        {
+          "mot": "merc",
+          "score": 1.5305
+        },
+        {
+          "mot": "wow",
+          "score": 1.3829
+        },
+        {
+          "mot": "buon",
+          "score": 1.3659
+        },
+        {
+          "mot": "rapid",
+          "score": 1.3492
+        },
+        {
+          "mot": "molto",
+          "score": 1.3336
+        },
+        {
+          "mot": "bellissim",
+          "score": 1.2699
+        },
+        {
+          "mot": "piac",
+          "score": 1.2065
+        },
+        {
+          "mot": "sup",
+          "score": 1.1976
+        },
+        {
+          "mot": "useful",
+          "score": 1.1934
+        },
+        {
+          "mot": "bravo",
+          "score": 1.1842
+        },
+        {
+          "mot": "رائع",
+          "score": 1.1412
+        }
+      ],
+      "top_negatif": [
+        {
+          "mot": "non",
+          "score": -1.9313
+        },
+        {
+          "mot": "nicht",
+          "score": -1.7718
+        },
+        {
+          "mot": "updat",
+          "score": -1.6829
+        },
+        {
+          "mot": "bad",
+          "score": -1.5142
+        },
+        {
+          "mot": "die",
+          "score": -1.3927
+        },
+        {
+          "mot": "bug",
+          "score": -1.3733
+        },
+        {
+          "mot": "pas",
+          "score": -1.3559
+        },
+        {
+          "mot": "account",
+          "score": -1.325
+        },
+        {
+          "mot": "messag",
+          "score": -1.3193
+        },
+        {
+          "mot": "kein",
+          "score": -1.286
+        }
+      ]
+    }
+  },
+  "SVM Linéaire": {
+    "Negatif": {
+      "top_positif": [
+        {
+          "mot": "lit",
+          "score": 1.8747
+        },
+        {
+          "mot": "schlecht",
+          "score": 1.5947
+        },
+        {
+          "mot": "kanäl",
+          "score": 1.4687
+        },
+        {
+          "mot": "nul",
+          "score": 1.4587
+        },
+        {
+          "mot": "updat",
+          "score": 1.4466
+        },
+        {
+          "mot": "login",
+          "score": 1.4249
+        },
+        {
+          "mot": "account",
+          "score": 1.3949
+        },
+        {
+          "mot": "messeng lit",
+          "score": 1.321
+        },
+        {
+          "mot": "get",
+          "score": 1.3201
+        },
+        {
+          "mot": "worst",
+          "score": 1.3185
+        },
+        {
+          "mot": "annoying",
+          "score": 1.3101
+        },
+        {
+          "mot": "impossibl",
+          "score": 1.2974
+        },
+        {
+          "mot": "not",
+          "score": 1.2926
+        },
+        {
+          "mot": "pessim",
+          "score": 1.2771
+        },
+        {
+          "mot": "inutil",
+          "score": 1.2752
+        },
+        {
+          "mot": "blocc",
+          "score": 1.2364
+        },
+        {
+          "mot": "schifo",
+          "score": 1.2253
+        },
+        {
+          "mot": "werbung",
+          "score": 1.2234
+        },
+        {
+          "mot": "kein",
+          "score": 1.2186
+        },
+        {
+          "mot": "photos",
+          "score": 1.2166
+        }
+      ],
+      "top_negatif": [
+        {
+          "mot": "easy",
+          "score": -1.4074
+        },
+        {
+          "mot": "pas mal",
+          "score": -1.3518
+        },
+        {
+          "mot": "ich kein",
+          "score": -1.2401
+        },
+        {
+          "mot": "toll",
+          "score": -1.2318
+        },
+        {
+          "mot": "cool",
+          "score": -1.1803
+        },
+        {
+          "mot": "excellent",
+          "score": -1.1484
+        },
+        {
+          "mot": "ottim",
+          "score": -1.0666
+        },
+        {
+          "mot": "merc",
+          "score": -1.0609
+        },
+        {
+          "mot": "dank",
+          "score": -1.0596
+        },
+        {
+          "mot": "top",
+          "score": -1.0211
+        }
+      ]
+    },
+    "Neutre": {
+      "top_positif": [
+        {
+          "mot": "lik use",
+          "score": 2.0893
+        },
+        {
+          "mot": "access",
+          "score": 1.7594
+        },
+        {
+          "mot": "nearby",
+          "score": 1.7438
+        },
+        {
+          "mot": "boutiqu",
+          "score": 1.6367
+        },
+        {
+          "mot": "len",
+          "score": 1.6188
+        },
+        {
+          "mot": "gratuit",
+          "score": 1.5985
+        },
+        {
+          "mot": "lov indi",
+          "score": 1.4599
+        },
+        {
+          "mot": "app help",
+          "score": 1.4527
+        },
+        {
+          "mot": "app problem",
+          "score": 1.4424
+        },
+        {
+          "mot": "hang",
+          "score": 1.4419
+        },
+        {
+          "mot": "delet",
+          "score": 1.4217
+        },
+        {
+          "mot": "mut stor",
+          "score": 1.4144
+        },
+        {
+          "mot": "frais",
+          "score": 1.3886
+        },
+        {
+          "mot": "disponibl",
+          "score": 1.3755
+        },
+        {
+          "mot": "nicht richtig",
+          "score": 1.3702
+        },
+        {
+          "mot": "handl",
+          "score": 1.3551
+        },
+        {
+          "mot": "ich kein",
+          "score": 1.3284
+        },
+        {
+          "mot": "propos",
+          "score": 1.3237
+        },
+        {
+          "mot": "possibl",
+          "score": 1.3232
+        },
+        {
+          "mot": "dispos",
+          "score": 1.3191
+        }
+      ],
+      "top_negatif": [
+        {
+          "mot": "vrai",
+          "score": -1.1153
+        },
+        {
+          "mot": "app",
+          "score": -1.0908
+        },
+        {
+          "mot": "lot bug",
+          "score": -0.9205
+        },
+        {
+          "mot": "tho",
+          "score": -0.9029
+        },
+        {
+          "mot": "command",
+          "score": -0.847
+        },
+        {
+          "mot": "temp",
+          "score": -0.8429
+        },
+        {
+          "mot": "sempr",
+          "score": -0.8369
+        },
+        {
+          "mot": "chauffeur",
+          "score": -0.8206
+        },
+        {
+          "mot": "servic client",
+          "score": -0.8024
+        },
+        {
+          "mot": "rapid",
+          "score": -0.7753
+        }
+      ]
+    },
+    "Positif": {
+      "top_positif": [
+        {
+          "mot": "easy",
+          "score": 1.5999
+        },
+        {
+          "mot": "excellent",
+          "score": 1.3382
+        },
+        {
+          "mot": "top",
+          "score": 1.3022
+        },
+        {
+          "mot": "bellissim",
+          "score": 1.2056
+        },
+        {
+          "mot": "meilleur",
+          "score": 1.1785
+        },
+        {
+          "mot": "ottim",
+          "score": 1.1751
+        },
+        {
+          "mot": "merc",
+          "score": 1.1181
+        },
+        {
+          "mot": "rapid",
+          "score": 1.0854
+        },
+        {
+          "mot": "sehr",
+          "score": 1.0507
+        },
+        {
+          "mot": "beautiful",
+          "score": 1.0286
+        },
+        {
+          "mot": "rien dir",
+          "score": 1.0143
+        },
+        {
+          "mot": "ottimo",
+          "score": 1.0041
+        },
+        {
+          "mot": "رائع",
+          "score": 1.0035
+        },
+        {
+          "mot": "best app",
+          "score": 1.0035
+        },
+        {
+          "mot": "toll",
+          "score": 0.9896
+        },
+        {
+          "mot": "intéress",
+          "score": 0.985
+        },
+        {
+          "mot": "cool",
+          "score": 0.9752
+        },
+        {
+          "mot": "buon",
+          "score": 0.973
+        },
+        {
+          "mot": "pas mal",
+          "score": 0.9699
+        },
+        {
+          "mot": "piac",
+          "score": 0.9627
+        }
+      ],
+      "top_negatif": [
+        {
+          "mot": "lit",
+          "score": -1.4488
+        },
+        {
+          "mot": "werbung",
+          "score": -1.2416
+        },
+        {
+          "mot": "updat",
+          "score": -1.2392
+        },
+        {
+          "mot": "channel",
+          "score": -1.2022
+        },
+        {
+          "mot": "schlecht",
+          "score": -1.1815
+        },
+        {
+          "mot": "kanäl",
+          "score": -1.1417
+        },
+        {
+          "mot": "account",
+          "score": -1.1182
+        },
+        {
+          "mot": "kein",
+          "score": -1.1068
+        },
+        {
+          "mot": "nic use",
+          "score": -1.0879
+        },
+        {
+          "mot": "non",
+          "score": -1.0856
+        }
+      ]
+    }
+  },
+  "Random Forest": {
+    "global": [
+      {
+        "mot": "good",
+        "score": 0.01194
+      },
+      {
+        "mot": "app",
+        "score": 0.010826
+      },
+      {
+        "mot": "non",
+        "score": 0.010627
+      },
+      {
+        "mot": "nicht",
+        "score": 0.008215
+      },
+      {
+        "mot": "nic",
+        "score": 0.007087
+      },
+      {
+        "mot": "account",
+        "score": 0.006922
+      },
+      {
+        "mot": "pas",
+        "score": 0.005792
+      },
+      {
+        "mot": "sup",
+        "score": 0.005471
+      },
+      {
+        "mot": "cool",
+        "score": 0.005417
+      },
+      {
+        "mot": "updat",
+        "score": 0.005334
+      },
+      {
+        "mot": "appliqu",
+        "score": 0.005066
+      },
+      {
+        "mot": "bad",
+        "score": 0.004751
+      },
+      {
+        "mot": "bien",
+        "score": 0.004593
+      },
+      {
+        "mot": "ne",
+        "score": 0.004577
+      },
+      {
+        "mot": "best",
+        "score": 0.004571
+      },
+      {
+        "mot": "bon",
+        "score": 0.004527
+      },
+      {
+        "mot": "die",
+        "score": 0.004511
+      },
+      {
+        "mot": "tres",
+        "score": 0.004221
+      },
+      {
+        "mot": "login",
+        "score": 0.004176
+      },
+      {
+        "mot": "messag",
+        "score": 0.004063
+      },
+      {
+        "mot": "excellent",
+        "score": 0.003984
+      },
+      {
+        "mot": "problem",
+        "score": 0.003969
+      },
+      {
+        "mot": "client",
+        "score": 0.00393
+      },
+      {
+        "mot": "gut",
+        "score": 0.003809
+      },
+      {
+        "mot": "ottim",
+        "score": 0.003749
+      },
+      {
+        "mot": "amazing",
+        "score": 0.003437
+      },
+      {
+        "mot": "kein",
+        "score": 0.003299
+      },
+      {
+        "mot": "merc",
+        "score": 0.003294
+      },
+      {
+        "mot": "even",
+        "score": 0.003095
+      },
+      {
+        "mot": "ich",
+        "score": 0.003068
+      }
+    ]
+  }
+}

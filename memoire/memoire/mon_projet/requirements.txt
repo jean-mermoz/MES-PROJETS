@@ -1,0 +1,22 @@
+streamlit>=1.32.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+nltk>=3.8.1
+plotly>=5.18.0
+fastapi>=0.110.0
+uvicorn>=0.27.0
+sqlalchemy>=2.0.0
+transformers>=4.38.0
+torch>=2.2.0
+sentencepiece>=0.1.99
+tiktoken>=0.5.0
+python-multipart>=0.0.9
+pydantic>=2.0.0
+numpy>=1.24.0
+
+# Notes d'installation :
+# 1. spaCy retiré — incompatible avec Python 3.14.
+#    Normalisation assurée par NLTK SnowballStemmer (FR + EN).
+# 2. torch version CPU (plus légère) :
+#    pip install torch --index-url https://download.pytorch.org/whl/cpu
+# 3. sentencepiece + tiktoken requis pour le tokenizer CamemBERT.

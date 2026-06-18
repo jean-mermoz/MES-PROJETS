@@ -1,0 +1,417 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --orange:  #E8720A;
+  --orange2: #F89B30;
+  --green:   #009A44;
+  --green2:  #00C958;
+  --red:     #C00000;
+  --bg:      #F5EFE4;
+  --card:    #FDF8F0;
+  --border:  #E8C99A;
+  --text:    #2C1A06;
+  --muted:   #9A7050;
+  --dark:    #1A0D00;
+}
+
+html, body {
+  font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+  font-size: 14px;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  height: 100%;
+  overflow: hidden;
+}
+
+#root {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+#root > * {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  overflow-y: auto;
+}
+
+/* ── Layout principal ─────────────────────────────────────────────── */
+.app-shell {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  background: var(--bg);
+  overflow: hidden !important;
+}
+
+.app-main {
+  flex: 1;
+  min-width: 0;
+  overflow-y: auto;
+  height: 100vh;
+}
+
+.page-content {
+  width: 100%;
+  padding: 28px 32px 48px;
+}
+
+/* ── Typographie ──────────────────────────────────────────────────── */
+h1 { font-size: 22px; font-weight: 900; color: var(--dark); letter-spacing: -.4px; }
+h2 { font-size: 16px; font-weight: 800; color: var(--text); }
+h3 { font-size: 13px; font-weight: 700; color: var(--text); }
+p  { line-height: 1.6; color: var(--text); }
+
+/* ── Scrollbar ────────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: #EDE4D5; }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg, var(--orange), var(--green)); border-radius: 99px; }
+
+/* ── Inputs ───────────────────────────────────────────────────────── */
+input, textarea, select {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13px;
+  color: var(--text);
+  background: var(--card);
+  border: 1.5px solid #E0C090;
+  border-radius: 11px;
+  padding: 9px 13px;
+  outline: none;
+  transition: border-color .2s, box-shadow .2s, transform .15s;
+  caret-color: var(--orange);
+}
+input:focus, textarea:focus {
+  border-color: var(--orange);
+  box-shadow: 0 0 0 3px rgba(232,114,10,.12);
+  transform: translateY(-1px);
+}
+input::placeholder, textarea::placeholder { color: #B09070; }
+
+/* ── Boutons primaires ────────────────────────────────────────────── */
+.btn-primary {
+  background: linear-gradient(135deg, #E8720A, #F89B30);
+  color: #fff;
+  border: none;
+  border-radius: 11px;
+  padding: 10px 28px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  box-shadow: 0 3px 12px rgba(232,114,10,.28);
+  transition: transform .18s, box-shadow .18s;
+}
+.btn-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(232,114,10,.42);
+}
+.btn-primary:active:not(:disabled) { transform: translateY(0); }
+.btn-primary:disabled { background: #D0B898; box-shadow: none; cursor: not-allowed; }
+
+.btn-green {
+  background: linear-gradient(135deg, #009A44, #00C958);
+  color: #fff;
+  border: none;
+  border-radius: 11px;
+  padding: 10px 28px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  box-shadow: 0 3px 12px rgba(0,154,68,.28);
+  transition: transform .18s, box-shadow .18s;
+}
+.btn-green:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,154,68,.42); }
+.btn-green:disabled { background: #B0C8B8; box-shadow: none; cursor: not-allowed; }
+
+/* ── KPI Cards ────────────────────────────────────────────────────── */
+.kpi-card {
+  background: var(--card);
+  border: 1.5px solid var(--border);
+  border-radius: 16px;
+  padding: 16px 14px 13px;
+  flex: 1;
+  min-width: 140px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(232,114,10,.05);
+  transition: transform .22s cubic-bezier(.34,1.56,.64,1), box-shadow .22s;
+  cursor: default;
+}
+.kpi-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 12px 32px rgba(232,114,10,.15);
+}
+
+/* ── Cards génériques ─────────────────────────────────────────────── */
+.card {
+  background: var(--card);
+  border: 1.5px solid var(--border);
+  border-radius: 18px;
+  padding: 24px;
+  transition: box-shadow .2s;
+}
+.card:hover { box-shadow: 0 6px 24px rgba(232,114,10,.1); }
+
+/* ── Lignes de tableau ────────────────────────────────────────────── */
+.tr-hover {
+  transition: background .15s;
+  cursor: default;
+}
+.tr-hover:hover { background: rgba(232,114,10,.05) !important; }
+
+/* ── Boutons filtre / tab ─────────────────────────────────────────── */
+.btn-tab {
+  padding: 8px 18px;
+  border: none;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  background: transparent;
+  border-bottom: 3px solid transparent;
+  border-radius: 8px 8px 0 0;
+  transition: color .15s, border-color .15s, background .15s;
+}
+.btn-tab:hover { background: rgba(232,114,10,.06); color: var(--orange); }
+.btn-tab.active { color: var(--orange); border-bottom-color: var(--orange); }
+
+.btn-filter {
+  padding: 5px 14px;
+  border-radius: 99px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform .15s, box-shadow .15s, background .15s;
+}
+.btn-filter:hover:not(.active) { transform: translateY(-1px); box-shadow: 0 3px 8px rgba(232,114,10,.2); }
+.btn-filter.active { transform: translateY(-1px); }
+
+/* ── Sidebar items ────────────────────────────────────────────────── */
+.nav-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  margin-bottom: 3px;
+  border-radius: 11px;
+  border: 1px solid transparent;
+  border-left: 3px solid transparent;
+  cursor: pointer;
+  text-align: left;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  background: transparent;
+  color: var(--muted);
+  transition: background .18s, color .18s, border-color .18s, transform .18s, box-shadow .18s;
+}
+.nav-item:hover {
+  background: rgba(232,114,10,.1);
+  color: var(--text);
+  border-color: rgba(232,114,10,.2);
+  transform: translateX(3px);
+}
+.nav-item.active {
+  background: rgba(232,114,10,.14);
+  color: var(--orange);
+  border-left-color: var(--orange);
+  border-color: rgba(232,114,10,.3);
+  font-weight: 700;
+  transform: translateX(3px);
+}
+
+/* ── Badge sentiment ──────────────────────────────────────────────── */
+.sentiment-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border-radius: 99px;
+  padding: 3px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  transition: transform .15s, box-shadow .15s;
+}
+.sentiment-badge:hover { transform: scale(1.06); box-shadow: 0 2px 8px rgba(0,0,0,.1); }
+
+/* ── PageHeader bulle animation ───────────────────────────────────── */
+.page-header { animation: fadeSlideDown .35s cubic-bezier(.22,1,.36,1) both; }
+@keyframes fadeSlideDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── KPI row animation ────────────────────────────────────────────── */
+.kpi-row > * {
+  animation: fadeUp .3s cubic-bezier(.22,1,.36,1) both;
+}
+.kpi-row > *:nth-child(1) { animation-delay: .05s; }
+.kpi-row > *:nth-child(2) { animation-delay: .10s; }
+.kpi-row > *:nth-child(3) { animation-delay: .15s; }
+.kpi-row > *:nth-child(4) { animation-delay: .20s; }
+.kpi-row > *:nth-child(5) { animation-delay: .25s; }
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Exemples rapides ─────────────────────────────────────────────── */
+.exemple-btn {
+  background: var(--card);
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  padding: 7px 13px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12px;
+  color: var(--text);
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color .15s, color .15s, transform .15s, box-shadow .15s;
+}
+.exemple-btn:hover {
+  border-color: var(--orange);
+  color: var(--orange);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(232,114,10,.18);
+}
+
+/* ── Reco card hover ──────────────────────────────────────────────── */
+.reco-card {
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-bottom: 10px;
+  position: relative;
+  overflow: hidden;
+  transition: transform .2s, box-shadow .2s;
+}
+.reco-card:hover { transform: translateX(4px); box-shadow: 0 4px 16px rgba(0,0,0,.08); }
+
+/* ── Tooltip Recharts custom ──────────────────────────────────────── */
+.recharts-tooltip-wrapper { transition: opacity .15s !important; }
+
+/* ── Animations globales ──────────────────────────────────────────── */
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes fadeIn { from { opacity: 0 } to { opacity: 1 } }
+@keyframes slideInRight { from { transform: translateX(100%) } to { transform: translateX(0) } }
+@keyframes bearNod { from { transform: translateX(-50%) rotate(-5deg); } to { transform: translateX(-50%) rotate(5deg); } }
+@keyframes waveLeft { from { transform: rotate(-30deg); } to { transform: rotate(15deg); } }
+@keyframes waveRight { from { transform: rotate(30deg); } to { transform: rotate(-15deg); } }
+@keyframes stepLeft { from { transform: translateY(0) rotate(-10deg); } to { transform: translateY(-14px) rotate(5deg); } }
+@keyframes stepRight { from { transform: translateY(-14px) rotate(10deg); } to { transform: translateY(0) rotate(-5deg); } }
+@keyframes dotBounce { from { transform: translateY(0); opacity: 0.4; } to { transform: translateY(-10px); opacity: 1; } }
+@keyframes shadowPulse { from { transform: scaleX(1); opacity: 0.25; } to { transform: scaleX(0.5); opacity: 0.08; } }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .4; } }
+
+/* ── Bouton CamemBERT IA — glow pulsant permanent ─────────────────── */
+@keyframes bertGlow {
+  0%   { box-shadow: 0 0 0 0 rgba(124,58,237,0),   0 3px 12px rgba(124,58,237,.15); border-color: #C4B5FD; }
+  50%  { box-shadow: 0 0 0 6px rgba(124,58,237,.22), 0 6px 20px rgba(124,58,237,.35); border-color: #7C3AED; }
+  100% { box-shadow: 0 0 0 0 rgba(124,58,237,0),   0 3px 12px rgba(124,58,237,.15); border-color: #C4B5FD; }
+}
+.btn-bert-glow {
+  animation: bertGlow 1.8s ease-in-out infinite;
+}
+
+/* ── Sidebar toggle (mobile) ──────────────────────────────────────── */
+.sidebar-toggle {
+  display: none;
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 300;
+  background: linear-gradient(135deg,#E8720A,#F89B30);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  width: 40px;
+  height: 40px;
+  font-size: 18px;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(232,114,10,.4);
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── Sidebar ──────────────────────────────────────────────────────── */
+.sidebar {
+  width: 240px;
+  height: 100vh;
+  flex-shrink: 0;
+  background: linear-gradient(175deg, #FDF6EC 0%, #F9EDD8 60%, #F5E4C5 100%);
+  border-right: 1.5px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  box-shadow: 3px 0 16px rgba(232,114,10,.08);
+  transition: transform .3s cubic-bezier(.22,1,.36,1);
+  overflow-y: auto;
+  z-index: 100;
+}
+
+/* ── Responsive — tablette ────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .sidebar-toggle { display: flex; }
+
+  .sidebar {
+    position: fixed;
+    top: 0; left: 0; bottom: 0;
+    transform: translateX(-100%);
+    width: 260px;
+    z-index: 250;
+  }
+  .sidebar.open { transform: translateX(0); }
+
+  .app-shell { position: relative; }
+
+  .page-content { padding: 20px 16px 48px; }
+
+  .kpi-row { flex-direction: column; }
+  .kpi-card { min-width: 0; }
+}
+
+/* ── Responsive — mobile ──────────────────────────────────────────── */
+@media (max-width: 600px) {
+  .page-content { padding: 56px 12px 48px; }
+
+  h1 { font-size: 18px; }
+
+  .card { padding: 16px; }
+
+  table { font-size: 12px; }
+
+  /* Masquer certaines colonnes de tableau sur mobile */
+  .hide-mobile { display: none !important; }
+
+  /* Formulaires pleine largeur */
+  .card input, .card textarea, .card select { font-size: 16px; }
+
+  /* Boutons empilés sur mobile */
+  .btn-row-mobile {
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+  .btn-row-mobile > * { width: 100% !important; text-align: center; justify-content: center; }
+}
+
+/* ── Tableaux scrollables sur mobile ─────────────────────────────── */
+.table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-radius: 12px;
+}
+
+/* ── Notification panel mobile ───────────────────────────────────── */
+@media (max-width: 600px) {
+  .notif-panel {
+    left: 8px !important;
+    right: 8px !important;
+    width: auto !important;
+    top: 56px !important;
+  }
+}

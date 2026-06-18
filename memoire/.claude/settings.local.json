@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(& \"C:\\\\Python314\\\\python.exe\" --version; & \"C:\\\\Python314\\\\Scripts\\\\streamlit.exe\" --version 2>$null)",
+      "PowerShell(& \"C:\\\\Python314\\\\python.exe\" -m pip install streamlit pandas plotly scikit-learn --quiet 2>&1 | Select-Object -Last 10)",
+      "PowerShell(cd \"C:\\\\Users\\\\jules\\\\Desktop\\\\memoire \\(2\\)\\\\memoire\"; $env:STREAMLIT_BROWSER_GATHER_USAGE_STATS = \"false\"; Start-Process -FilePath \"C:\\\\Python314\\\\python.exe\" -ArgumentList \"-m streamlit run dashboard.py --server.headless true --browser.gatherUsageStats false\" -WindowStyle Normal)",
+      "PowerShell(Start-Sleep -Seconds 5; Invoke-WebRequest -Uri \"http://localhost:8501\" -TimeoutSec 5 -UseBasicParsing -ErrorAction SilentlyContinue | Select-Object StatusCode)",
+      "PowerShell(npm *)",
+      "PowerShell(& \"C:\\\\Python314\\\\python.exe\" -m pip install fastapi uvicorn python-jose bcrypt sqlalchemy python-multipart --quiet 2>&1 | Select-Object -Last 5)",
+      "PowerShell(Start-Sleep -Seconds 8; Invoke-WebRequest -Uri \"http://localhost:5173\" -TimeoutSec 5 -UseBasicParsing -ErrorAction SilentlyContinue | Select-Object StatusCode; Invoke-WebRequest -Uri \"http://localhost:8000/docs\" -TimeoutSec 5 -UseBasicParsing -ErrorAction SilentlyContinue | Select-Object StatusCode)",
+      "PowerShell(& \"C:\\\\Python314\\\\python.exe\" -m pip install nltk numpy --quiet 2>&1 | Select-Object -Last 3)"
+    ]
+  }
+}

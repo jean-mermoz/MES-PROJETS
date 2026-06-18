@@ -1,0 +1,29 @@
+{
+  "base_model": "Davlan/afro-xlmr-base",
+  "accuracy": 0.7033,
+  "f1_macro": 0.5757,
+  "best_f1": 0.579,
+  "nb_train": 2425,
+  "nb_test": 428,
+  "epochs": 3,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.8854,
+      "accuracy": 0.6986,
+      "f1_macro": 0.5059
+    },
+    {
+      "epoch": 2,
+      "loss": 0.7687,
+      "accuracy": 0.6916,
+      "f1_macro": 0.579
+    },
+    {
+      "epoch": 3,
+      "loss": 0.7294,
+      "accuracy": 0.7033,
+      "f1_macro": 0.5757
+    }
+  ]
+}
